@@ -229,6 +229,16 @@ _Building blocks crafted from bricks, ash bricks, and silt bricks_
   - minecraft:brick_slab
 
 
+## Copper:
+**Contains:**
+_Copper ores, raw, ingots, nuggets, storage blocks, building blocks_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:copper
+  - Too many to list
+  - It's actually nested tags it's that many
+  - 😱
+
+
 ## Iron:
 **Contains:**
 _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_  
@@ -273,9 +283,27 @@ _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_
   - quark:raw_gold_bricks_wall
 
 
+## Diamond:
+**Contains:**
+_Diamond, Block of Diamond, Diamond Ores_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:diamond
+  - minecraft:diamond_block
+  - minecraft:diamond
+  - #minecraft:diamond_ores
+
+
+## Netherite:
+**Contains:**
+_Netherite Ingots, Netherite Blocks_  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**
+- minecraft:netherite_ingot
+- minecraft:netherite_block
+
+
 ## Emerald:
 **Contains:**
-_Emerald, Block of Emerald, Redstone Ores_  
+_Emerald, Block of Emerald, Emerald Ores_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
 - #void_builder:emerald
   - minecraft:emerald_block
@@ -287,10 +315,46 @@ _Emerald, Block of Emerald, Redstone Ores_
 **Contains:**
 _Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:emerald
+- #void_builder:lapis_lazuli
   - minecraft:lapis_block
   - minecraft:lapis_lazuli
   - #minecraft:lapis_ores
+
+
+## Amethyst:
+**Contains:**
+_Amethyst Shards, Amethyst Buds, Amethyst Blocks_  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**
+- minecraft:amethyst
+- minecraft:amethyst_block
+- minecraft:budding_amethyst
+- minecraft:small_amethyst_bud
+- minecraft:medium_amethyst_bud
+- minecraft:large_amethyst_bud
+- minecraft:amethyst_cluster
+- twigs:polished_amethyst
+- twigs:cut_amethyst
+
+
+## Quartz:
+**Contains:**
+_Nether Quartz, Nether Quartz Ore, Nether Quartz Block, and building blocks from_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:quartz
+  - minecraft:quartz
+  - minecraft:quartz_block
+  - #minecraft:quartz_ores
+  - minecraft:quartz_stairs
+  - minecraft:quartz_slab
+  - minecraft:chiseled_quartz_block
+  - minecraft:quartz_bricks
+  - minecraft:quartz_pillar
+  - minecraft:smooth_quartz
+  - minecraft:smooth_quartz_stairs
+  - minecraft:smooth_quartz_slab
+  - quark:quartz_vertical_slab
+  - quark:smooth_quartz_vertical_slab
+  - twigs:quartz_column
 
 
 ## Redstone:
