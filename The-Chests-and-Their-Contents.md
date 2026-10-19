@@ -34,19 +34,6 @@ _Doors, Trapdoors_
 - #minecraft:trapdoors
 
 
-## Redstone Triggers & Devices:
-**Contains:**
-_Pressure Plates, Buttons, Levers..._  
-**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:redstone_triggers
-  - #minecraft:wooden_pressure_plates
-  - minecraft:stone_pressure_plate
-  - minecraft:polished_blackstone_pressure_plate
-  - minecraft:heavy_weighted_pressure_plate
-  - minecraft:light_weighted_pressure_plate
-  - #minecraft:buttons
-
-
 ## Stone & Cobblestone
 **Contains:**
 _Stone, Cobblestone blocks only_  
@@ -59,7 +46,7 @@ _Stone, Cobblestone blocks only_
 **Contains:**
 _Building blocks crafted from stone and cobblestone_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:overworld_stones/stone_things
+- #void_builder:overworld_stones/stone
   - minecraft:stone_stairs
   - minecraft:stone_slab
   - minecraft:cobblestone_stairs
@@ -91,7 +78,7 @@ _Deepslate and Cobbled Deepslate blocks only_
 **Contains:**
 _Building blocks crafted from deepslate and cobbled deepslate_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:overworld_stones/deepslate_things
+- #void_builder:overworld_stones/deepslate
   - minecraft:cobbled_deepslate_stairs
   - minecraft:cobbled_deepslate_slab
   - minecraft:chiseled_deepslate
@@ -118,7 +105,7 @@ _Building blocks crafted from deepslate and cobbled deepslate_
 **Contains:**
 _All variations of Sandstone and the building blocks crafted from them_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:sandstone_things
+- #void_builder:sandstone
   - minecraft:sandstone
   - minecraft:sandstone_stairs
   - minecraft:sandstone_slab
@@ -128,7 +115,7 @@ _All variations of Sandstone and the building blocks crafted from them_
   - minecraft:smooth_sandstone_slab
   - minecraft:cut_sandstone
   - minecraft:cut_sandstone_slab
-- #void_builder:red_sandstone_things
+- #void_builder:red_sandstone
   - minecraft:red_sandstone
   - minecraft:red_sandstone_stairs
   - minecraft:red_sandstone_slab
@@ -138,43 +125,43 @@ _All variations of Sandstone and the building blocks crafted from them_
   - minecraft:smooth_red_sandstone_slab
   - minecraft:cut_red_sandstone
   - minecraft:cut_red_sandstone_slab
-- #void_builder:biomesoplenty/white_sandstone_things
-- #void_builder:biomesoplenty/orange_sandstone_things
-- #void_builder:biomesoplenty/black_sandstone_things
+- #void_builder:biomesoplenty/white_sandstone
+- #void_builder:biomesoplenty/orange_sandstone
+- #void_builder:biomesoplenty/black_sandstone
 
 
 ## Other Overworld Stone:
 **Contains:**
 _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and all building blocks crafted from them_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:overworld_stones/granite_things
+- #void_builder:overworld_stones/granite
   - minecraft:granite
   - minecraft:granite_stairs
   - minecraft:granite_slab
   - minecraft:polished_granite
   - minecraft:polished_granite_stairs
   - minecraft:polished_granite_slab
-- #void_builder:overworld_stones/diorite_things
+- #void_builder:overworld_stones/diorite
   - minecraft:diorite
   - minecraft:diorite_stairs
   - minecraft:diorite_slab
   - minecraft:polished_diorite
   - minecraft:polished_diortie_stairs
   - minecraft:polished_diorite_slab
-- #void_builder:overworld_stones/andesite_things
+- #void_builder:overworld_stones/andesite
   - minecraft:andesite
   - minecraft:andesite_stairs
   - minecraft:andesite_slab
   - minecraft:polished_andesite
   - minecraft:polished_andesite_stairs
   - minecraft:polished_andesite_slab
-- #void_builder:overworld_stones/calcite_things
+- #void_builder:overworld_stones/calcite
   - minecraft:calcite
-- #void_builder:overworld_stones/dripstone_things
+- #void_builder:overworld_stones/dripstone
   - minecraft:dripstone_block
-- #void_builder:overworld_stones/tuff_things
+- #void_builder:overworld_stones/tuff
   - minecraft:tuff
-- #void_builder:overworld_stones/prismarine_things
+- #void_builder:overworld_stones/prismarine
   - minecraft:prismarine
   - minecraft:prismarine_stairs
   - minecraft:prismarine_slab
@@ -189,9 +176,9 @@ _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and
 ## Groundbreaking Nether!:
 _Stone and dirt types found in the Nether_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:nether_ground/netherrack_things
+- #void_builder:nether_ground/netherrack
   - minecraft:netherrack
-- #void_builder:nether_ground/nether_brick_things
+- #void_builder:nether_ground/nether_brick
   - minecraft:nether_bricks
   - minecraft:cracked_nether_bricks
   - minecraft:nether_brick_stairs
@@ -200,11 +187,11 @@ _Stone and dirt types found in the Nether_
   - minecraft:red_nether_bricks
   - minecraft:red_nether_brick_stairs
   - minecraft:red_nether_brick_slab
-- #void_builder:nether_ground/basalt_things
+- #void_builder:nether_ground/basalt
   - minecraft:basalt
   - minecraft:smooth_basalt
   - minecraft:polished_basalt
-- #void_builder:nether_ground/blackstone_things
+- #void_builder:nether_ground/blackstone
   - minecraft:blackstone
   - minecraft:gilded_blackstone
   - minecraft:blackstone_stairs
@@ -218,7 +205,7 @@ _Stone and dirt types found in the Nether_
   - minecraft:polished_blackstone_brick_stairs
   - minecraft:polished_blackstone_brick_slab
 - #void_builder:nether_ground/nether_dirt
-- #void_builder:nether_ground/soul_sand_things
+- #void_builder:nether_ground/soul_sand
 
 
 ## Burn Baby BURN!
@@ -236,7 +223,7 @@ _Dedicated fuel items_
 **Contains:**
 _Building blocks crafted from bricks, ash bricks, and silt bricks_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:brick_things
+- #void_builder:brick
   - minecraft:bricks
   - minecraft:brick_stairs
   - minecraft:brick_slab
@@ -246,12 +233,12 @@ _Building blocks crafted from bricks, ash bricks, and silt bricks_
 **Contains:**
 _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:iron_things
+- #void_builder:iron
+  - minecraft:iron_block
   - #minecraft:iron_ores
   - #forge:raw_materials/iron
   - #forge:ingots/iron
   - #forge:nuggets/iron
-  - #forge:storage_blocks/iron
   - #forge:storage_blocks/raw_iron
   - quark:raw_iron_bricks
   - quark:raw_iron_bricks_stairs
@@ -272,18 +259,61 @@ _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_
 **Contains:**
 _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
-- #void_builder:gold_things
+- #void_builder:gold
+  - minecraft:gold_block
   - #minecraft:gold_ores
   - #forge:raw_materials/gold
   - #forge:ingots/gold
   - #forge:nuggets/gold
-  - #forge:storage_blocks/gold
   - #forge:storage_blocks/raw_gold
   - quark:raw_gold_bricks
   - quark:raw_gold_bricks_stairs
   - quark:raw_gold_bricks_slab
   - quark:raw_gold_bricks_vertical_slab
   - quark:raw_gold_bricks_wall
+
+
+## Emerald:
+**Contains:**
+_Emerald, Block of Emerald, Redstone Ores_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:emerald
+  - minecraft:emerald_block
+  - minecraft:emerald
+  - #minecraft:emerald_ores
+
+
+## Lapis Lazuli:
+**Contains:**
+_Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:emerald
+  - minecraft:lapis_block
+  - minecraft:lapis_lazuli
+  - #minecraft:lapis_ores
+
+
+## Redstone:
+**Contains:**
+_Redstone, Block of Redstone, Redstone Ores_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:redstone
+  - minecraft:redstone_block
+  - minecraft:redstone
+  - #minecraft:redstone_ores
+
+
+## Redstone Triggers & Devices:
+**Contains:**
+_Pressure Plates, Buttons, Levers..._  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #void_builder:redstone_triggers
+  - #minecraft:wooden_pressure_plates
+  - minecraft:stone_pressure_plate
+  - minecraft:polished_blackstone_pressure_plate
+  - minecraft:heavy_weighted_pressure_plate
+  - minecraft:light_weighted_pressure_plate
+  - #minecraft:buttons
 
 
 ## Bars & Chains:
