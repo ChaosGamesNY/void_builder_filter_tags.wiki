@@ -1,6 +1,8 @@
 # [[Home]]
 
-## [[Sophisticated Storage]]
+## The Mods in Use
+- [[Sophisticated Storage]]
 
-## [[Chests Index]]
-### [[Chests 001-005]]
+## Storage System
+- [[Chests Index]]
+  - [[Chests 001-005]]
