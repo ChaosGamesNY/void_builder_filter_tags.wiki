@@ -1,4 +1,4 @@
-**Total Boxes So Far: 23 of 152**  
+**Total Boxes So Far: 35 of 152**  
 152 is the count of _double_ chests assuming the number given in the build tut is counting the amount of single chests. Also considering we've edited the roof a bit and don't need to interact with the actual chests there might be more once the build is complete.
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
@@ -33,6 +33,44 @@ _Doors, Trapdoors_
 - #minecraft:doors
 - #minecraft:trapdoors
 
+
+## Dirt, Dirt & MOAR Dirt
+**Contains:**
+_Dirt blocks only_  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**
+- minecraft:dirt
+
+
+## Other Overworld Dirt:
+**Contains:**
+_Dirt block varients like Grass & Podzol. Mud Blocks. Building block from dirt & mud_  
+- #void_builder:overworld_dirts/dirt_natural_blocks
+  - minecraft:grass_block
+  - minecraft:podzol
+  - minecraft:mycelium
+  - minecraft:dirt_path
+  - minecraft:coarse_dirt
+  - minecraft:rooted_dirt
+  - minecraft:farmland
+  - minecraft:moss_block
+  - minecraft:moss_carpet
+  - decorative_blocks:rocky_dirt
+  - twigs:rocky_dirt
+- #void_builder:overworld_dirts/dirt_building_blocks
+  - quark:dirt_bricks
+  - quark:dirt_bricks_stairs
+  - quark:dirt_bricks_slab
+  - quark:dirt_bricks_vertical_slab
+- #void_builder:overworld_dirts/mud
+  - minecraft:mud
+  - minecraft:packed_mud
+  - minecraft:mud_bricks
+  - minecraft:mud_brick_stairs
+  - minecraft:mud_brick_slab
+  - quark:carved_mud_bricks
+  - quark:mud_pillar
+  - quark:mud_brick_lattice
+  - quark:mud_brick_vertical_slab
 
 ## Stone & Cobblestone
 **Contains:**
@@ -219,6 +257,14 @@ _Dedicated fuel items_
 - farmersdelight:tree_bark
 
 
+## Glass:
+**Contains:**
+_Glass, Stained Glass, Glass Panes, Stained Glass Panes_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #forge:glass
+- #forge:glass_panes
+
+
 ## Brick Things:
 **Contains:**
 _Building blocks crafted from bricks, ash bricks, and silt bricks_  
@@ -227,6 +273,34 @@ _Building blocks crafted from bricks, ash bricks, and silt bricks_
   - minecraft:bricks
   - minecraft:brick_stairs
   - minecraft:brick_slab
+  - quark:brick_vertical_slab
+  - supplementaries:ash_bricks
+  - supplementaries:ash_bricks_stairs
+  - supplementaries:ash_bricks_slab
+  - twigs:cracked_bricks
+  - twigs:mixed_bricks
+  - twigs:chiseled_bricks
+  - twigs:mossy_bricks
+  - twigs:mossy_brick_stairs
+  - twigs:mossy_brick_slab
+  - twigs:silt_bricks
+  - twigs:cracked_silt_bricks
+  - twigs:silt_brick_stairs
+  - twigs:silt_brick_slab
+  - twigs:chiseled_silt_bricks
+  - twigs:mixed_silt_bricks
+  - v_slab_compat:twigs/mossy_brick_vertical_slab
+  - v_slab_compat:supplementaries/ash_bricks_vertical_slab
+  - v_slab_compat:twigs/silt_brick_vertical_slab
+
+## Terracotta & Concrete:
+**Contains:**
+_Terracotta plani & colored, Concrete, Concrete powder_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #minecraft:terracotta
+- #void_builder:glazed_terracotta
+- #forge:concrete
+- #forge:concrete_powders
 
 
 ## Copper:
@@ -394,6 +468,23 @@ _iron bars, chains, other metal varients of both_
 - mcwlights:copper_chain
 
 
+## The Rainbow Is Itchy:
+**Contains:**
+_Wools, Carpet, Banners, Flags_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #minecraft:wool
+- #minecraft:wool_carpets
+- #minecraft:banners
+- #supplementaries:flags
+
+
+## Insomnia Strikes Again
+**Contains:**
+_Beds (vanilla & modded), Sleeping Bags, Hammocks_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #minecraft:beds
+
+
 ## Pickaxe Chest:
 **Contains:**
 _Pickaxes! vanilla, modded, enchanted, any tier, any and all pickaxes_  
@@ -447,3 +538,10 @@ _Swords, Tridents, Bows, Crossbows_
 _Arrows! All sorts!_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
 - #minecraft:arrows
+
+
+## Extra Storage Containers:
+**Contains:**
+_Any storage container except vanilla barrels (those are in Villager Workstations)_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**
+- #minecraft:shulkerboxes
