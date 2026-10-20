@@ -1,4 +1,4 @@
-**Total Boxes So Far: 35 of 152**  
+**Total Boxes So Far: 38 of 152**  
 152 is the count of _double_ chests assuming the number given in the build tut is counting the amount of single chests. Also considering we've edited the roof a bit and don't need to interact with the actual chests there might be more once the build is complete.
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
