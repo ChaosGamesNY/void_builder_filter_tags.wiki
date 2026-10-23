@@ -1,4 +1,4 @@
-**Total Boxes So Far: 44 of 152**
+**Total Boxes So Far: 56 of 152**
 152 is the count of _double_ chests assuming the number given in the build tut is counting the amount of single chests. Also considering we've edited the roof a bit and don't need to interact with the actual chests there might be more once the build is complete.
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
@@ -14,6 +14,65 @@ _Logs, Planks, Wooden Stairs, Wooden Slabs, Wooden Vertical Slabs_
 - #minecraft:wooden_stairs
 - #minecraft:wooden_slabs
 - #quark:wooden_vertical_slabs
+
+
+## Not All Plants Are Edible?!
+**Contents Summary:**
+_Saplings, Sticks, Bamboo, Flowers, Small Plants_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:flora/overworld_flora
+  - minecraft:mangrove_roots
+  - minecraft:muddy_mangrove_roots
+  - minecraft:mushroom_stem
+  - #minecraft:leaves
+  - minecraft:brown_mushroom_block
+  - minecraft:red_mushroom_block
+  - #minecraft:saplings
+  - minecraft:grass
+  - minecraft:fern
+  - minecraft:dead_bush
+  - #minecraft:flowers
+  - minecraft:spore_blossom
+  - minecraft:bamboo
+  - minecraft:cactus
+  - minecraft:vine
+  - minecraft:tall_grass
+  - minecraft:large_fern
+  - minecraft:glow_lichen
+  - minecraft:hanging_roots
+  - minecraft:glow_berries
+  - minecraft:sweet_berries
+
+
+## Wet Plants
+**Contents Summary:**
+_Dripleaf, Lilypads, Coral_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:flora/water_flora
+  - minecraft:big_dripleaf,
+  - minecraft:small_dripleaf
+  - minecraft:lily_pad
+  - minecraft:seagrass
+  - minecraft:kelp
+  - I'm not listing _all_ the coral but yeah that too
+
+## Shit Grows in Nether?!
+**Contents Summary:**
+_Plants that grow in the Nether_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:nether_flora
+  - #minecraft:wart_blocks
+  - minecraft:crimson_fungus
+  - minecraft:warped_fungus
+  - minecraft:crimson_roots
+  - minecraft:warped_roots
+  - minecraft:nether_sprouts
+  - minecraft:weeping_vines
+  - minecraft:twisting_vines
+  - minecraft:nether_wart
 
 
 ## Fences, Gates, & Walls:
@@ -37,7 +96,7 @@ _Doors, Trapdoors_
 - #minecraft:trapdoors
 
 
-## Dirt, Dirt & MOAR Dirt
+## Dirty Little Thing
 **Contents Summary:**
 _Dirt blocks only_  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
@@ -241,15 +300,15 @@ _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and
   - minecraft:dark_prismarine_slab
 
 
-## Hot Stuff that Needs to Cool Down:
+## Hot Shit that Needs to Cool Down:
 **Contents Summary:**
 _Magma Blocks, Obsidian, Crying Obsidian, Lava Buckets, Magma Cream_  
 **🟡Basic Filter: ✅ Allow, 🍎 Match Item**
- ◆ minecraft:magma_block
- ◆ minecraft:obsidian
- ◆ minecraft:crying_obsidian
- ◆ minecraft:lava_bucket
- ◆ minecraft:magma_cream
+- minecraft:magma_block
+- minecraft:obsidian
+- minecraft:crying_obsidian
+- minecraft:lava_bucket
+- minecraft:magma_cream
 
 
 ## Groundbreaking Nether!:
@@ -307,6 +366,23 @@ _Stone and dirt types found in the Nether_
   - quark:smooth_soul_sandstone_slab
   - quark:smooth_soul_sandstone_vertical_slab
   - quark:smooth_soul_sandstone_stairs
+
+
+## It's The End of The World as We Know It!
+**Contents Summary:**
+_Things from the End_  
+**🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
+- minecraft:end_stone
+- minecraft:end_stone_bricks
+- minecraft:end_stone_brick_stairs
+- minecraft:end_stone_brick_slab
+- minecraft:purpur_block
+- minecraft:purpur_pillar
+- minecraft:purpur_stairs
+- minecraft:purpur_slab
+- minecraft:chorus_plant
+- minecraft:chorus_flower
+- minecraft:end_portal_frame
 
 
 ## Burn Baby BURN!
@@ -406,9 +482,71 @@ _Copper ores, raw, ingots, storage blocks, building blocks_
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:copper
-  - Too many to list
-  - It's actually nested tags it's that many
-  - 😱
+  - #minecraft:copper_ores
+  - minecraft:raw_copper
+  - minecraft:copper_ingot
+  - #void_builder:copper/copper_blocks
+    - minecraft:copper_block
+    - minecraft:cut_copper
+    - minecraft:cut_copper_stairs
+    - minecraft:cut_copper_slab
+    - quark:cut_copper_vertical_slab
+    - twigs:copper_pillar
+  - #void_builder:copper/exposed_copper_blocks
+    - minecraft:exposed_copper
+    - minecraft:exposed_cut_copper
+    - minecraft:exposed_cut_copper_stairs
+    - minecraft:exposed_cut_copper_slab
+    - quark:exposed_cut_copper_vertical_slab
+    - twigs:exposed_copper_pillar
+  - #void_builder:copper/weathered_copper_blocks
+    - minecraft:weathered_copper
+    - minecraft:weathered_cut_copper
+    - minecraft:weathered_cut_copper_stairs
+    - minecraft:weathered_cut_copper_slab
+    - quark:weathered_cut_copper_vertical_slab
+    - twigs:weathered_copper_pillar
+  - #void_builder:copper/oxidized_copper_blocks
+    - minecraft:oxidized_copper
+    - minecraft:oxidized_cut_copper
+    - minecraft:oxidized_cut_copper_stairs
+    - minecraft:oxidized_cut_copper_slab
+    - quark:oxidized_cut_copper_vertical_slab
+    - twigs:oxidized_copper_pillar
+  - #void_builder:copper/waxed_copper_blocks
+    - minecraft:waxed_copper_block
+    - minecraft:waxed_cut_copper
+    - minecraft:waxed_cut_copper_stairs
+    - minecraft:waxed_cut_copper_slab
+    - quark:waxed_cut_copper_vertical_slab
+    - twigs:waxed_copper_pillar
+  - #void_builder:copper/waxed_exposed_copper_blocks
+    - minecraft:waxed_exposed_copper
+    - minecraft:waxed_exposed_cut_copper
+    - minecraft:waxed_exposed_cut_copper_stairs
+    - minecraft:waxed_exposed_cut_copper_slab
+    - quark:waxed_exposed_cut_copper_vertical_slab
+    - twigs:waxed_exposed_copper_pillar
+  - #void_builder:copper/waxed_weathered_copper_blocks
+    - minecraft:waxed_weathered_copper
+    - minecraft:waxed_weathered_cut_copper
+    - minecraft:waxed_weathered_cut_copper_stairs
+    - minecraft:waxed_weathered_cut_copper_slab
+    - quark:waxed_weathered_cut_copper_vertical_slab
+    - twigs:waxed_weathered_copper_pillar
+  - #void_builder:copper/waxed_oxidized_copper_blocks
+    - minecraft:waxed_oxidized_copper
+    - minecraft:waxed_oxidized_cut_copper
+    - minecraft:waxed_oxidized_cut_copper_stairs
+    - minecraft:waxed_oxidized_cut_copper_slab
+    - quark:waxed_oxidized_cut_copper_vertical_slab
+    - twigs:waxed_oxidized_copper_pillar
+  - #void_builder:copper/raw_copper_blocks
+    - minecraft:raw_copper_block
+    - quark:raw_copper_bricks
+    - quark:raw_copper_bricks_stairs
+    - quark:raw_copper_bricks_slab
+    - quark:raw_copper_bricks_vertical_slab
 
 
 ## Iron:
@@ -548,18 +686,33 @@ _Redstone, Block of Redstone, Redstone Ores_
   - #minecraft:redstone_ores
 
 
-## Redstone Triggers & Devices:
+## Redstone Components:
 **Contents Summary:**
-_Pressure Plates, Buttons, Levers..._  
+_Pressure Plates, Buttons, Levers, Hoppers, Pistons..._  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
-- #void_builder:redstone_triggers
+- #void_builder:redstone_components
   - #minecraft:wooden_pressure_plates
   - minecraft:stone_pressure_plate
   - minecraft:polished_blackstone_pressure_plate
   - minecraft:heavy_weighted_pressure_plate
   - minecraft:light_weighted_pressure_plate
   - #minecraft:buttons
+  - minecraft:redstone_torch
+  - minecraft:repeater
+  - minecraft:comparator
+  - minecraft:target
+  - minecraft:lever
+  - minecraft:calibrated_sculk_sensor
+  - minecraft:tripwire_hook
+  - minecraft:daylight_detector
+  - minecraft:piston
+  - minecraft:sticky_piston
+  - minecraft:dispenser
+  - minecraft:dropper
+  - minecraft:hopper
+  - minecraft:trapped_chest
+  - minecraft:observer
 
 
 ## Bars & Chains:
@@ -628,7 +781,7 @@ _Garden hoes! All of them!_
 - #minecraft:hoes
 
 
-## Other Tools Chest:
+## Weirdly Specific Tools:
 **Contents Summary:**
 _All other tool and tool like items_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -636,6 +789,10 @@ _All other tool and tool like items_
 - #void_builder:tools_other
   - minecraft:sponge
   - minecraft:wet_sponge
+  - minecraft:ladder
+  - minecraft:scaffolding
+  - minecraft:lightning_rod
+  - minecraft:ender_eye
   - #refurbished_furniture:items
 
 
@@ -658,11 +815,47 @@ _Arrows! All sorts!_
 - #minecraft:arrows
 
 
+## Not So Vegan Minecraft:
+**Contents Summary:**
+_Mob drops, hostile, neutral and passive mobs alike. Except wool and meats._  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:mob_loot
+  - minecraft:bone_block
+  - minecraft:slime_block
+  - minecraft:cobweb
+  - minecraft:string
+
+
+## Animal I Have Become
+**Contents Summary:**
+_Mob Utilities. Items and blocks used to interact with or create mobs_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- minecraft:turtle_egg
+- minecraft:carved_pumpkin
+- minecraft:hay_block
+- minecraft:bee_nest
+- minecraft:beehive
+
+
+## A Seedy Place
+**Contents Summary:**
+_Seeds and Bonemeal_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #forge:seeds
+
 ## Produce:
 **Contents Summary:**
 _Raw produce from the garden_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
+- #void_builder:produce
+  - #void_builder:cooking/fruit_ground
+    - minecraft:melon
+  - #void_builder:cooking/squash
+    - minecraft:pumpkin
 
 
 ## Other Food Ingredients:
@@ -670,17 +863,171 @@ _Raw produce from the garden_
 _Other raw food ingredients not grown in the garden_  
 **🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
- ◆ #void_builder:cooking/colds
+- #void_builder:cooking/colds
   - minecraft:ice
   - minecraft:packed_ice
   - minecraft:blue_ice
   - minecraft:snow_block
   - minecraft:snow
+- #void_builder:cooking/mushrooms
+  - minecraft:brown_mushroom
+  - minecraft:red_mushroom
+  - #forge:mushrooms
+- #void_builder:cooking/unsorted
+  - minecraft:sugar_cane
+  - minecraft:cocoa_beans
+  - minecraft:dried_kelp_block
+  - minecraft:honey_block
+
+
+## Misc Crafting Materials
+**Contents Summary:**
+_Other unsorted crafting materials_  
+**🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
+**Contents Detailed:**
+- #void_builder:misc_materials
+  - minecraft:honeycomb_block
+
+
+## High Voltage
+**Contents Summary:**
+_Item Light Sources_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:lights
+  - #minecraft:candles
+  - minecraft:glowstone
+  - minecraft:shroomlight
+  - minecraft:jack_o_lantern
+  - minecraft:campfire
+  - #void_builder:lights/torches
+    - minecraft:torch
+    - adorn:stone_torch
+  - #void_builder:lights/lanterns
+    - minecraft:lantern
+    - #adorn:candlelit_lanterns
+    - suppsquared:copper_lantern
+    - suppsquared:crimson_lantern
+  - #void_builder:lights/soul_lights
+    - minecraft:soul_torch
+    - minecraft:soul_lantern
+    - minecraft:soul_campfire
+    - decorative_blocks:soul_chandelier
+    - decorative_blocks:soul_brazier
+    - supplementaries:sconce_soul
+    - twigs:soul_lamp
+  - minecraft:end_rod
+  - minecraft:redstone_lamp
+  - #void_builder:lights/paper_lanterns
+    - #furnish:paper_lamps
+    - quark:paper_lantern
+    - quark:paper_lantern_sakura
+    - twigs:paper_lantern
+    - twigs:allium_paper_lantern
+    - twigs:blue_orchid_paper_lantern
+    - twigs:crimson_roots_paper_lantern
+    - twigs:dandelion_paper_lantern
+    - twigs:torchflower_paper_lantern
+  - #void_builder:lights/water_lights
+    - minecraft:sea_lantern
+    - minecraft:sea_pickle
+    - minecraft:ochre_froglight
+    - minecraft:verdant_froglight
+    - minecraft:pearlescent_froglight
+  - #void_builder:mcwlights
+  - #adorn:table_lamps
+  - furnish:skull_torch
+  - furnish:wither_skull_torch
+
+
+## Functional Blocks
+**Contents Summary:**
+_Blocks that DO something, ie crafting table, anvil, bookshelf_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:blocks_that_do
+  - minecraft:crafting_table
+  - minecraft:stonecutter
+  - minecraft:cartography_table
+  - minecraft:fletching_table
+  - minecraft:smithing_table
+  - minecraft:grindstone
+  - minecraft:loom
+  - minecraft:furnace
+  - minecraft:smoker
+  - minecraft:blast_furnace
+  - minecraft:anvil
+  - minecraft:chipped_anvil
+  - minecraft:damaged_anvil
+  - minecraft:composter
+  - minecraft:note_block
+  - minecraft:jukebox
+  - minecraft:enchanting_table
+  - minecraft:end_crystal
+  - minecraft:brewing_stand
+  - minecraft:cauldron
+  - minecraft:bell
+  - minecraft:beacon
+  - minecraft:conduit
+  - minecraft:lodestone
+  - minecraft:bookshelf
+  - #forge:bookshelves
+  - minecraft:chiseled_bookshelf
+  - minecraft:lectern
+  - minecraft:respawn_anchor
+
+
+## Call Me Pretty
+**Contents Summary:**
+_Purely decorative items/blocks_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:decorative
+  - minecraft:flower_pot
+  - minecraft:armor_stand
+  - minecraft:item_frame
+  - minecraft:glow_item_frame
+  - minecraft:painting
+  - #minecraft:signs
+  - #minecraft:hanging_signs
+  - minecraft:skeleton_head
+  - minecraft:wither_skeleton_head
+  - minecraft:player_head
+  - minecraft:zombie_head
+  - minecraft:creeper_head
+  - minecraft:piglin_head
+  - minecraft:dragon_head
+  - minecraft:dragon_egg
+
+
+## Archaeology & Relics
+**Contents Summary:**  
+**Ancient City:** _Sculk, Echo Shards, Disc Fragments, Music Disc 5_  
+**Surface Archaeology:** _brushes, pottery sherds, decorated pots, suspicious sand/gravel_  
+**Sniffer stuff:** _sniffer eggs, torchflower seeds, pitcher pods_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+- #void_builder:archaeology/sniffer
+  - minecraft:sniffer_egg
+  - minecraft:torchflower_seeds
+  - minecraft:pitcher_pod
+- #void_builder:archaeology/ancient_city
+  - minecraft:sculk
+  - minecraft:sculk_vein
+  - minecraft:sculk_catalyst
+  - minecraft:sculk_shrieker
+  - minecraft:sculk_sensor
+- #void_builder:archaeology/surface
+  - minecraft:suspicious_sand
+  - minecraft:suspicious_gravel
+  - minecraft:decorated_pot
 
 
 ## Extra Storage Containers:
 **Contents Summary:**
-_Any storage container except vanilla barrels (those are in Villager Workstations)_  
+_Any storage container_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
-- #minecraft:shulkerboxes
+- #void_builder:storage
+  - #minecraft:shulkerboxes
+  - #forge:chests
+  - #forge:barrels
