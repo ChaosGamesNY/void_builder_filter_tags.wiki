@@ -1,4 +1,4 @@
-**Total Boxes So Far: 56 of 152**
+**Total Boxes So Far: 57 of 152**  
 152 is the count of _double_ chests assuming the number given in the build tut is counting the amount of single chests. Also considering we've edited the roof a bit and don't need to interact with the actual chests there might be more once the build is complete.
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
@@ -255,7 +255,7 @@ _All variations of Sandstone and the building blocks crafted from them_
 - #void_builder:biomesoplenty/black_sandstone
 
 
-## Other Overworld Stone:
+## Good Boys Don't Play Rock and Roll:
 **Contents Summary:**
 _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and all building blocks crafted from them_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -642,7 +642,7 @@ _Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_
 _Amethyst Shards, Amethyst Buds, Amethyst Blocks_  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
-- minecraft:amethyst
+- minecraft:amethyst_shard
 - minecraft:amethyst_block
 - minecraft:budding_amethyst
 - minecraft:small_amethyst_bud
@@ -713,6 +713,22 @@ _Pressure Plates, Buttons, Levers, Hoppers, Pistons..._
   - minecraft:hopper
   - minecraft:trapped_chest
   - minecraft:observer
+
+
+## Railway
+**Contents Summary:**
+_Rails and minecarts_  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
+**Contents Detailed:**
+- minecraft:rail
+- minecraft:powered_rail
+- minecraft:detector_rail
+- minecraft:activator_rail
+- minecraft:minecart
+- minecraft:hopper_minecart
+- minecraft:chest_minecart
+- minecraft:furnace_minecart
+- minecraft:tnt_minecart
 
 
 ## Bars & Chains:
@@ -794,6 +810,15 @@ _All other tool and tool like items_
   - minecraft:lightning_rod
   - minecraft:ender_eye
   - #refurbished_furniture:items
+
+
+## It's dangerous to go alone! Take this.
+**Contents Summary:**
+_Adventure gear. Boats, compasses, maps_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:adventure_gear
+  - Boats and stuff I'll elaborate in the morning
 
 
 ## Zombies? ZOMBIES!:
