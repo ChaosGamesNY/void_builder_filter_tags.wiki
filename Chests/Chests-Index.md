@@ -3,9 +3,10 @@
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
 
-## Logs, Planks, Wood:
+## Got Wood?:
 **Contents Summary:**
 _Logs, Planks, Wooden Stairs, Wooden Slabs, Wooden Vertical Slabs_  
+**In World:** Exists, might need more mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:logs
@@ -19,6 +20,7 @@ _Logs, Planks, Wooden Stairs, Wooden Slabs, Wooden Vertical Slabs_
 ## Not All Plants Are Edible?!
 **Contents Summary:**
 _Saplings, Sticks, Bamboo, Flowers, Small Plants_  
+**In World:** Exists  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:flora/overworld_flora
@@ -48,6 +50,7 @@ _Saplings, Sticks, Bamboo, Flowers, Small Plants_
 ## Wet Plants
 **Contents Summary:**
 _Dripleaf, Lilypads, Coral_  
+**In World:** Exists  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:flora/water_flora
@@ -61,6 +64,7 @@ _Dripleaf, Lilypads, Coral_
 ## Shit Grows in Nether?!
 **Contents Summary:**
 _Plants that grow in the Nether_  
+**In World:** Exists  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:nether_flora
@@ -75,9 +79,10 @@ _Plants that grow in the Nether_
   - minecraft:nether_wart
 
 
-## Fences, Gates, & Walls:
+## Ye Olde Gatekeeping:
 **Contents Summary:**
 _Fences, Gates, Walls_  
+**In World:** Exists, Completed  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:fences
@@ -87,9 +92,10 @@ _Fences, Gates, Walls_
 - #minecraft:walls
 
 
-## Doors & Trapdoors:
+## Red Doors? Black Doors? Trapdoors!:
 **Contents Summary:**
 _Doors, Trapdoors_  
+**In World:** Exists, Completed  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:doors
@@ -99,14 +105,18 @@ _Doors, Trapdoors_
 ## Dirty Little Thing
 **Contents Summary:**
 _Dirt blocks only_  
+**In World:** Exists, Completed  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:dirt
 
 
-## Other Overworld Dirt:
+## Not a Clean Spot:
 **Contents Summary:**
 _Dirt block varients like Grass & Podzol. Mud Blocks. Building block from dirt & mud_  
+**In World:** Exists, Might need more mod support  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
 - #void_builder:overworld_dirts/dirt_natural_blocks
   - minecraft:grass_block
   - minecraft:podzol
@@ -135,18 +145,20 @@ _Dirt block varients like Grass & Podzol. Mud Blocks. Building block from dirt &
   - quark:mud_brick_lattice
   - quark:mud_brick_vertical_slab
 
-## Stone & Cobblestone
+## For Those About to Rock
 **Contents Summary:**
 _Stone, Cobblestone blocks only_  
+**In World:** ✓  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:stone
 - minecraft:cobblestone
 
 
-## Stone Things
+## We Will Rock You
 **Contents Summary:**
 _Building blocks crafted from stone and cobblestone_  
+**In World:** ✓  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:overworld_stones/stone
@@ -169,18 +181,20 @@ _Building blocks crafted from stone and cobblestone_
   - minecraft:mossy_stone_brick_slab
 
 
-## Deepslate + Cobbled
+## Back In Black
 **Contents Summary:**
 _Deepslate and Cobbled Deepslate blocks only_  
+**In World:** ✓  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:deepslate
 - minecraft:cobbled_deepslate
 
 
-## Deepslate Things
+## It's Not a Phase Mom!
 **Contents Summary:**
 _Building blocks crafted from deepslate and cobbled deepslate_  
+**In World:** ✓  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:overworld_stones/deepslate
@@ -206,9 +220,10 @@ _Building blocks crafted from deepslate and cobbled deepslate_
   - twigs:deepslate_column
 
 
-## Gravel & Flint
+## Really Really Ridiculously Small Rocks
 **Contents Summary:**
 _Gravel, Flint, building blocks made from both_  
+**In World:** ✓  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:gravel
@@ -225,9 +240,10 @@ _Gravel, Flint, building blocks made from both_
   - twigs:gravel_brick_slab
 
 
-## Sandstone:
+## Bikini Bottom:
 **Contents Summary:**
 _All variations of Sandstone and the building blocks crafted from them_  
+**In World:** ✓  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:sandstone
