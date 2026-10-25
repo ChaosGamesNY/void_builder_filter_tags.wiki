@@ -3,10 +3,10 @@
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
 
-## Got Wood?:
+## Got Wood?
 **Contents Summary:**
 _Logs, Planks, Wooden Stairs, Wooden Slabs, Wooden Vertical Slabs_  
-**In World:** Exists, might need more mod support  
+**In World:** Exists, Completed  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:logs
@@ -15,12 +15,13 @@ _Logs, Planks, Wooden Stairs, Wooden Slabs, Wooden Vertical Slabs_
 - #minecraft:wooden_stairs
 - #minecraft:wooden_slabs
 - #quark:wooden_vertical_slabs
+- #quark:hollow_logs
 
 
 ## Not All Plants Are Edible?!
 **Contents Summary:**
 _Saplings, Sticks, Bamboo, Flowers, Small Plants_  
-**In World:** Exists  
+**In World:** Exists, Tag still incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:flora/overworld_flora
@@ -50,7 +51,7 @@ _Saplings, Sticks, Bamboo, Flowers, Small Plants_
 ## Wet Plants
 **Contents Summary:**
 _Dripleaf, Lilypads, Coral_  
-**In World:** Exists  
+**In World:** Exists, Tag might need mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:flora/water_flora
@@ -64,7 +65,7 @@ _Dripleaf, Lilypads, Coral_
 ## Shit Grows in Nether?!
 **Contents Summary:**
 _Plants that grow in the Nether_  
-**In World:** Exists  
+**In World:** Exists, Tag probably incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:nether_flora
@@ -148,7 +149,7 @@ _Dirt block varients like Grass & Podzol. Mud Blocks. Building block from dirt &
 ## For Those About to Rock
 **Contents Summary:**
 _Stone, Cobblestone blocks only_  
-**In World:** ✓  
+**In World:** Exists, Completed  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:stone
@@ -158,7 +159,7 @@ _Stone, Cobblestone blocks only_
 ## We Will Rock You
 **Contents Summary:**
 _Building blocks crafted from stone and cobblestone_  
-**In World:** ✓  
+**In World:** Exists, Might need mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:overworld_stones/stone
@@ -184,7 +185,7 @@ _Building blocks crafted from stone and cobblestone_
 ## Back In Black
 **Contents Summary:**
 _Deepslate and Cobbled Deepslate blocks only_  
-**In World:** ✓  
+**In World:** Exists, Completed  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:deepslate
@@ -194,7 +195,7 @@ _Deepslate and Cobbled Deepslate blocks only_
 ## It's Not a Phase Mom!
 **Contents Summary:**
 _Building blocks crafted from deepslate and cobbled deepslate_  
-**In World:** ✓  
+**In World:** Exists, Might need additional mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:overworld_stones/deepslate
@@ -223,7 +224,7 @@ _Building blocks crafted from deepslate and cobbled deepslate_
 ## Really Really Ridiculously Small Rocks
 **Contents Summary:**
 _Gravel, Flint, building blocks made from both_  
-**In World:** ✓  
+**In World:** Exists, Tag Incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:gravel
@@ -243,7 +244,7 @@ _Gravel, Flint, building blocks made from both_
 ## Bikini Bottom:
 **Contents Summary:**
 _All variations of Sandstone and the building blocks crafted from them_  
-**In World:** ✓  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:sandstone
@@ -274,6 +275,7 @@ _All variations of Sandstone and the building blocks crafted from them_
 ## Good Boys Don't Play Rock and Roll:
 **Contents Summary:**
 _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and all building blocks crafted from them_  
+**In World:** Exists, Tags Incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:overworld_stones/granite
@@ -319,6 +321,7 @@ _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and
 ## Hot Shit that Needs to Cool Down:
 **Contents Summary:**
 _Magma Blocks, Obsidian, Crying Obsidian, Lava Buckets, Magma Cream_  
+**In World:** Exists, Complete  
 **🟡Basic Filter: ✅ Allow, 🍎 Match Item**
 - minecraft:magma_block
 - minecraft:obsidian
@@ -330,6 +333,7 @@ _Magma Blocks, Obsidian, Crying Obsidian, Lava Buckets, Magma Cream_
 ## Groundbreaking Nether!:
 **Contents Summary:**
 _Stone and dirt types found in the Nether_  
+**In World:** Exists, Might need additional mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:nether_ground/netherrack
@@ -387,7 +391,9 @@ _Stone and dirt types found in the Nether_
 ## It's The End of The World as We Know It!
 **Contents Summary:**
 _Things from the End_  
+**In World:** Exists, Complete ... maybe  
 **🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
+**Contents Detailed:**  
 - minecraft:end_stone
 - minecraft:end_stone_bricks
 - minecraft:end_stone_brick_stairs
@@ -401,11 +407,36 @@ _Things from the End_
 - minecraft:end_portal_frame
 
 
+## Quark Stones:
+**Contents Summary:**
+_Stone and stone like blocks from the mod Quark_  
+**In World:** Exists, Complete  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**  
+- #void_builder:quark/limestone
+- #void_builder:quark/jasper
+- #void_builder:quark/shale
+- #void_builder:quark/myalite
+- #void_builder:quark/permafrost
+
+
+## Twigs Stones:
+**Contents Summary:**
+_Stone and stone like blocks from the mod Twigs_  
+**In World:** Exists, Complete  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**  
+- #void_builder:twigs/schist
+- #void_builder:twigs/rhyolite
+- #void_builder:twigs/bloodstone
+
+
 ## Burn Baby BURN!
 **Contents Summary:**
 _Dedicated fuel items_  
+**In World:** Exists, Complete  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
-**Contents Detailed:**
+**Contents Detailed:**  
 - minecraft:coal
 - minecraft:charcoal
 - minecraft:coal_block
@@ -416,6 +447,7 @@ _Dedicated fuel items_
 ## Into the Furnace
 **Contents Summary:**
 _Items that can be cooked in the furnace but are not metals or foods_  
+**In World:** Exists, Complete ... maybe  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:clay
@@ -434,6 +466,7 @@ _Items that can be cooked in the furnace but are not metals or foods_
 ## Out of the Furnace
 **Contents Summary:**
 _Dedicated fuel items_  
+**In World:** Exists, Complete ... maybe  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
 **Contents Detailed:**
 - minecraft:netherite_scrap
@@ -443,18 +476,20 @@ _Dedicated fuel items_
 - twigs:silt_brick
 
 
-## Glass:
+## Glass Houses
 **Contents Summary:**
 _Glass, Stained Glass, Glass Panes, Stained Glass Panes_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #forge:glass
 - #forge:glass_panes
 
 
-## Brick Things:
+## Can't Throw These Bricks
 **Contents Summary:**
 _Building blocks crafted from bricks, ash bricks, and silt bricks_  
+**In World:** Exists, Complete ... maybe  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:brick
@@ -481,9 +516,10 @@ _Building blocks crafted from bricks, ash bricks, and silt bricks_
   - v_slab_compat:supplementaries/ash_bricks_vertical_slab
   - v_slab_compat:twigs/silt_brick_vertical_slab
 
-## Terracotta & Concrete:
+## What was Soft is Now Hard
 **Contents Summary:**
-_Terracotta plani & colored, Concrete, Concrete powder_  
+_Terracotta plain & colored, Concrete, Concrete powder_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:terracotta
@@ -492,9 +528,10 @@ _Terracotta plani & colored, Concrete, Concrete powder_
 - #forge:concrete_powders
 
 
-## Copper:
+## The Most Useless Metal
 **Contents Summary:**
 _Copper ores, raw, ingots, storage blocks, building blocks_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:copper
@@ -565,7 +602,7 @@ _Copper ores, raw, ingots, storage blocks, building blocks_
     - quark:raw_copper_bricks_vertical_slab
 
 
-## Iron:
+## Iron Maiden
 **Contents Summary:**
 _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -592,7 +629,7 @@ _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_
   - quark:iron_plate_stairs
 
 
-## Gold:
+## Perfect Pirate Booty
 **Contents Summary:**
 _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -611,7 +648,7 @@ _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_
   - quark:raw_gold_bricks_wall
 
 
-## Diamond:
+## Sparkle Sparkle
 **Contents Summary:**
 _Diamond, Block of Diamond, Diamond Ores_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -622,7 +659,7 @@ _Diamond, Block of Diamond, Diamond Ores_
   - #minecraft:diamond_ores
 
 
-## Netherite:
+## The Rarest of them All:
 **Contents Summary:**
 _Netherite Ingots, Netherite Blocks_  
 **🟡Basic Filter: ✅ Allow, 📦 Match Item**  
@@ -631,7 +668,7 @@ _Netherite Ingots, Netherite Blocks_
 - minecraft:netherite_block
 
 
-## Emerald:
+## Rupees! Wait, wrong game!
 **Contents Summary:**
 _Emerald, Block of Emerald, Emerald Ores_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
@@ -642,7 +679,7 @@ _Emerald, Block of Emerald, Emerald Ores_
   - #minecraft:emerald_ores
 
 
-## Lapis Lazuli:
+## Magic Ain't Cheap
 **Contents Summary:**
 _Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
