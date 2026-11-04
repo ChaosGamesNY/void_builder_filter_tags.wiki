@@ -1,4 +1,4 @@
-**Total Boxes So Far: 57 of 152**  
+**Total Boxes So Far: 64 of 152**  
 152 is the count of _double_ chests assuming the number given in the build tut is counting the amount of single chests. Also considering we've edited the roof a bit and don't need to interact with the actual chests there might be more once the build is complete.
 
 The following outline is of chests and their filters. Feel free to give suggestions creative box names. Swearing is fine, but please don't go overboard.
@@ -80,7 +80,7 @@ _Plants that grow in the Nether_
   - minecraft:nether_wart
 
 
-## Ye Olde Gatekeeping:
+## Ye Olde Gatekeeping
 **Contents Summary:**
 _Fences, Gates, Walls_  
 **In World:** Exists, Completed  
@@ -107,7 +107,7 @@ _Doors, Trapdoors_
 **Contents Summary:**
 _Dirt blocks only_  
 **In World:** Exists, Completed  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:dirt
 
@@ -150,7 +150,7 @@ _Dirt block varients like Grass & Podzol. Mud Blocks. Building block from dirt &
 **Contents Summary:**
 _Stone, Cobblestone blocks only_  
 **In World:** Exists, Completed  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:stone
 - minecraft:cobblestone
@@ -186,7 +186,7 @@ _Building blocks crafted from stone and cobblestone_
 **Contents Summary:**
 _Deepslate and Cobbled Deepslate blocks only_  
 **In World:** Exists, Completed  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:deepslate
 - minecraft:cobbled_deepslate
@@ -241,7 +241,7 @@ _Gravel, Flint, building blocks made from both_
   - twigs:gravel_brick_slab
 
 
-## Bikini Bottom:
+## Bikini Bottom
 **Contents Summary:**
 _All variations of Sandstone and the building blocks crafted from them_  
 **In World:** Exists, Complete  
@@ -272,7 +272,7 @@ _All variations of Sandstone and the building blocks crafted from them_
 - #void_builder:biomesoplenty/black_sandstone
 
 
-## Good Boys Don't Play Rock and Roll:
+## Good Boys Don't Play Rock and Roll
 **Contents Summary:**
 _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and all building blocks crafted from them_  
 **In World:** Exists, Tags Incomplete  
@@ -318,16 +318,30 @@ _Granite, Diorite, Andesite, Calcite, Dripstone, Tuff, and Prismarine blocks and
   - minecraft:dark_prismarine_slab
 
 
-## Hot Shit that Needs to Cool Down:
+## Hot Shit that Needs to Cool Down
 **Contents Summary:**
 _Magma Blocks, Obsidian, Crying Obsidian, Lava Buckets, Magma Cream_  
 **In World:** Exists, Complete  
-**🟡Basic Filter: ✅ Allow, 🍎 Match Item**
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
+**Contents Detailed:**
 - minecraft:magma_block
 - minecraft:obsidian
 - minecraft:crying_obsidian
 - minecraft:lava_bucket
 - minecraft:magma_cream
+
+## Cold Shit that Needs to Warm Up
+**Contents Summary:**
+_Ice, Packed Ice, Blue Ice, Snow, Snowballs, Powdered Snow Buckets_  
+**In World:** Nope!  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
+**Contents Detailed:**
+- minecraft:ice
+- minecraft:packed_ice
+- minecraft:blue_ice
+- minecraft:snow_block
+- minecraft:snow
+- minecraft:powder_snow_bucket
 
 
 ## Groundbreaking Nether!:
@@ -435,20 +449,21 @@ _Stone and stone like blocks from the mod Twigs_
 **Contents Summary:**
 _Dedicated fuel items_  
 **In World:** Exists, Complete  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**  
 - minecraft:coal
 - minecraft:charcoal
 - minecraft:coal_block
 - quark:charcoal_block
 - farmersdelight:tree_bark
+- aquaculture:driftwood
 
 
 ## Into the Furnace
 **Contents Summary:**
 _Items that can be cooked in the furnace but are not metals or foods_  
 **In World:** Exists, Complete ... maybe  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:clay
 - minecraft:sand
@@ -465,9 +480,9 @@ _Items that can be cooked in the furnace but are not metals or foods_
 
 ## Out of the Furnace
 **Contents Summary:**
-_Dedicated fuel items_  
+_Items that have been cooked in the furnace but aren't metal, food or glass_  
 **In World:** Exists, Complete ... maybe  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:netherite_scrap
 - minecraft:brick
@@ -605,6 +620,7 @@ _Copper ores, raw, ingots, storage blocks, building blocks_
 ## Iron Maiden
 **Contents Summary:**
 _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:iron
@@ -632,6 +648,7 @@ _Iron ores, raw, ingots, nuggets, storage blocks, building blocks_
 ## Perfect Pirate Booty
 **Contents Summary:**
 _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:gold
@@ -651,6 +668,7 @@ _Gold ores, raw, ingots, nuggets, storage blocks, building blocks_
 ## Sparkle Sparkle
 **Contents Summary:**
 _Diamond, Block of Diamond, Diamond Ores_  
+**In World:** Exists, Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:diamond
@@ -662,7 +680,8 @@ _Diamond, Block of Diamond, Diamond Ores_
 ## The Rarest of them All:
 **Contents Summary:**
 _Netherite Ingots, Netherite Blocks_  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**In World:** Exists, Complete?  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:netherite_ingot
 - minecraft:netherite_block
@@ -671,6 +690,7 @@ _Netherite Ingots, Netherite Blocks_
 ## Rupees! Wait, wrong game!
 **Contents Summary:**
 _Emerald, Block of Emerald, Emerald Ores_  
+**In World:** Exists, Complete?  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:emerald
@@ -682,6 +702,7 @@ _Emerald, Block of Emerald, Emerald Ores_
 ## Magic Ain't Cheap
 **Contents Summary:**
 _Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_  
+**In World:** Exists, Tag Needs Mod Support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:lapis_lazuli
@@ -693,7 +714,8 @@ _Lapis Lazuli, Block of Lapis Lazuli, Lapis Lazuli Ores_
 ## Amethyst:
 **Contents Summary:**
 _Amethyst Shards, Amethyst Buds, Amethyst Blocks_  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
+**In World:** Does not exist, Needs name, Tag complete maybe?  
+**🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:amethyst_shard
 - minecraft:amethyst_block
@@ -709,6 +731,7 @@ _Amethyst Shards, Amethyst Buds, Amethyst Blocks_
 ## Quartz:
 **Contents Summary:**
 _Nether Quartz, Nether Quartz Ore, Nether Quartz Block, and building blocks from_  
+**In World:** Does not exist, Needs name, Tag complete maybe?  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:quartz
@@ -731,6 +754,7 @@ _Nether Quartz, Nether Quartz Ore, Nether Quartz Block, and building blocks from
 ## Redstone:
 **Contents Summary:**
 _Redstone, Block of Redstone, Redstone Ores_  
+**In World:** Exists, Needs name, Needs moving, Tag Complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:redstone
@@ -742,6 +766,7 @@ _Redstone, Block of Redstone, Redstone Ores_
 ## Redstone Components:
 **Contents Summary:**
 _Pressure Plates, Buttons, Levers, Hoppers, Pistons..._  
+**In World:** Does not exist, Needs Name, Tag incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:redstone_components
@@ -771,6 +796,7 @@ _Pressure Plates, Buttons, Levers, Hoppers, Pistons..._
 ## Railway
 **Contents Summary:**
 _Rails and minecarts_  
+**In World:** Does not exist, Needs name, Might need tag/more  
 **🟡Basic Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
 - minecraft:rail
@@ -784,35 +810,32 @@ _Rails and minecarts_
 - minecraft:tnt_minecart
 
 
-## Bars & Chains:
-**Contents Summary:**
-_iron bars, chains, other metal varients of both_  
-**🟡Basic Filter: ✅ Allow, 📦 Match Item**  
-**Contents Detailed:**
-- minecraft:iron_bars
-- decorative_blocks:bar_panel
-- furnish:iron_bars_top
-- quark:gold_bars
-- minecraft:chain
-- decorative_blocks:chain
-- mcwlights:golden_chain
-- mcwlights:copper_chain
+## Terms and Conditions Apply
+**Contents Summary:** 
+_Explosives 💥_  
+**In World:** Does not exist, needs more items  
+**🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
+- minecraft:tnt
 
 
 ## The Rainbow Is Itchy:
 **Contents Summary:**
 _Wools, Carpet, Banners, Flags_  
+**In World:** Exists, Might need more mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:wool
 - #minecraft:wool_carpets
 - #minecraft:banners
 - #supplementaries:flags
+- #handcrafted:sheets
+- #handcrafted:cushions
 
 
 ## Insomnia Strikes Again
 **Contents Summary:**
 _Beds (vanilla & modded), Sleeping Bags, Hammocks_  
+**In World:** Does not exist, might need mod support  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:beds
@@ -821,6 +844,7 @@ _Beds (vanilla & modded), Sleeping Bags, Hammocks_
 ## Pickaxe Chest:
 **Contents Summary:**
 _Pickaxes! vanilla, modded, enchanted, any tier, any and all pickaxes_  
+**In World:** Does not exist, Needs name, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:pickaxes
@@ -829,6 +853,7 @@ _Pickaxes! vanilla, modded, enchanted, any tier, any and all pickaxes_
 ## Axe Chest:
 **Contents Summary:**
 _Axes! The ones to chop trees! Vanilla, modded, enchanted, yeah you get it, all axes_  
+**In World:** Does not exist, Needs name, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:axes
@@ -837,6 +862,7 @@ _Axes! The ones to chop trees! Vanilla, modded, enchanted, yeah you get it, all 
 ## Shovels Chest:
 **Contents Summary:**
 _Shovels! Yup same deal. Any and all shovels_  
+**In World:** Does not exist, Needs name, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:shovels
@@ -845,6 +871,7 @@ _Shovels! Yup same deal. Any and all shovels_
 ## Hoes Chest:
 **Contents Summary:**
 _Garden hoes! All of them!_  
+**In World:** Does not exist, Needs name, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:hoes
@@ -853,6 +880,7 @@ _Garden hoes! All of them!_
 ## Weirdly Specific Tools:
 **Contents Summary:**
 _All other tool and tool like items_  
+**In World:** Does not exist, Tag incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:tools_other
@@ -862,12 +890,16 @@ _All other tool and tool like items_
   - minecraft:scaffolding
   - minecraft:lightning_rod
   - minecraft:ender_eye
+  - minecraft:bucket
+  - minecraft:water_bucket
+  - #forge:tools/knives
   - #refurbished_furniture:items
 
 
 ## It's dangerous to go alone! Take this.
 **Contents Summary:**
 _Adventure gear. Boats, compasses, maps_  
+**In World:** Does not exist, Tag incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:adventure_gear
@@ -877,6 +909,7 @@ _Adventure gear. Boats, compasses, maps_
 ## Zombies? ZOMBIES!:
 **Contents Summary:**
 _Swords, Tridents, Bows, Crossbows_  
+**In World:** Does not exist, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:swords
@@ -888,6 +921,7 @@ _Swords, Tridents, Bows, Crossbows_
 ## Arrows Chest:
 **Contents Summary:**
 _Arrows! All sorts!_  
+**In World:** Does not exist, Needs name, Tag complete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #minecraft:arrows
@@ -896,6 +930,7 @@ _Arrows! All sorts!_
 ## Not So Vegan Minecraft:
 **Contents Summary:**
 _Mob drops, hostile, neutral and passive mobs alike. Except wool and meats._  
+**In World:** Does not exist, Tag incomplete  
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:mob_loot
@@ -903,6 +938,18 @@ _Mob drops, hostile, neutral and passive mobs alike. Except wool and meats._
   - minecraft:slime_block
   - minecraft:cobweb
   - minecraft:string
+
+
+## Name Pending
+**Contents Summary:**
+_Fishing Stuff, Mostly stuff from the Aquaculture mod, raw Aquaculture fish_  
+**In World:** Does not exist, Needs name, Tag incomplete  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #forge:tools/fishing_rods
+- #void_builder:aquaculture/fish
+- #void_builder:aquaculture/hooks
+- #void_builder:aquaculture/other
 
 
 ## Animal I Have Become
@@ -915,6 +962,14 @@ _Mob Utilities. Items and blocks used to interact with or create mobs_
 - minecraft:hay_block
 - minecraft:bee_nest
 - minecraft:beehive
+
+
+## Bucket List
+**Contents Summary:**
+_Mob Buckets_  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #forge:mob_buckets
 
 
 ## A Seedy Place
@@ -939,14 +994,9 @@ _Raw produce from the garden_
 ## Other Food Ingredients:
 **Contents Summary:**
 _Other raw food ingredients not grown in the garden_  
+**In World:** Does not exist, Needs name, Tag incomplete  
 **🌟Advanced Filter: ✅ Allow, 🍎 Match Item**  
 **Contents Detailed:**
-- #void_builder:cooking/colds
-  - minecraft:ice
-  - minecraft:packed_ice
-  - minecraft:blue_ice
-  - minecraft:snow_block
-  - minecraft:snow
 - #void_builder:cooking/mushrooms
   - minecraft:brown_mushroom
   - minecraft:red_mushroom
@@ -956,6 +1006,18 @@ _Other raw food ingredients not grown in the garden_
   - minecraft:cocoa_beans
   - minecraft:dried_kelp_block
   - minecraft:honey_block
+  - aquaculture:fish_fillet_raw
+- #forge:milk
+
+
+## Prepared Foods
+**Contents Summary:**
+_Prepared foods ready to eat_  
+**In World:** Does not exist, Needs name, Tag incomplete  
+**🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
+**Contents Detailed:**
+- #void_builder:food/fishy
+  - 
 
 
 ## Misc Crafting Materials
@@ -1061,6 +1123,16 @@ _Purely decorative items/blocks_
 **🌟Advanced Filter: ✅ Allow, 🏷️ Match Tag**  
 **Contents Detailed:**
 - #void_builder:decorative
+  - #void_builder:deco/bars
+    - minecraft:iron_bars
+    - decorative_blocks:bar_panel
+    - furnish:iron_bars_top
+    - quark:gold_bars
+  - #void_builder:deco/chains
+    - minecraft:chain
+    - decorative_blocks:chain
+    - mcwlights:golden_chain
+    - mcwlights:copper_chain
   - minecraft:flower_pot
   - minecraft:armor_stand
   - minecraft:item_frame
